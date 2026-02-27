@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoSip - Edible Cups for a Sustainable Future</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-green': '#38a169', // A nice medium green
+                        'secondary-beige': '#f5f5dc', // A light cream/beige
+                        'accent-brown': '#7a5230', // A warm brown for accents
+                        'dark-text': '#2d3748', // Dark charcoal for text
+                        'light-gray': '#edf2f7'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-dark-text bg-secondary-beige">
+
+    <!-- Navbar -->
+    <nav class="bg-primary-green p-4 shadow-lg fixed w-full z-10">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#hero" class="text-white text-2xl font-bold tracking-wide">EcoSip</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#hero" class="text-white hover:text-light-gray transition duration-300">Home</a>
+                <a href="#features" class="text-white hover:text-light-gray transition duration-300">Features</a>
+                <a href="#about" class="text-white hover:text-light-gray transition duration-300">About Us</a>
+                <a href="#contact" class="text-white hover:text-light-gray transition duration-300">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-primary-green pt-2 pb-4">
+            <a href="#hero" class="block text-white px-4 py-2 hover:bg-emerald-700">Home</a>
+            <a href="#features" class="block text-white px-4 py-2 hover:bg-emerald-700">Features</a>
+            <a href="#about" class="block text-white px-4 py-2 hover:bg-emerald-700">About Us</a>
+            <a href="#contact" class="block text-white px-4 py-2 hover:bg-emerald-700">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative bg-cover bg-center h-screen flex items-center justify-center text-center p-4" style="background-image: url('https://images.unsplash.com/photo-1601323315970-e4b50c000e31?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+        <div class="absolute inset-0 bg-dark-text opacity-60"></div>
+        <div class="relative z-10 text-white max-w-3xl mx-auto">
+            <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-4 drop-shadow-lg">Sip Sustainably. Eat Your Cup.</h1>
+            <p class="text-xl md:text-2xl mb-8 font-light">Revolutionizing your coffee and tea experience, one delicious, edible cup at a time.</p>
+            <a href="#features" class="bg-primary-green hover:bg-emerald-700 text-white font-bold py-3 px-8 rounded-full text-lg shadow-lg transition duration-300 transform hover:scale-105">Discover EcoSip</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 bg-light-gray">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-12 text-primary-green">Why Choose EcoSip?</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-5xl text-accent-brown mb-4">🌱</div>
+                    <h3 class="text-2xl font-semibold mb-3">Zero Waste</h3>
+                    <p class="text-gray-700">Eliminate single-use cup waste. Enjoy your beverage, then enjoy your cup!</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-5xl text-accent-brown mb-4">😋</div>
+                    <h3 class="text-2xl font-semibold mb-3">Delicious &amp; Nutritious</h3>
+                    <p class="text-gray-700">Our cups are made from natural ingredients, offering a tasty treat after your drink.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-5xl text-accent-brown mb-4">⏱️</div>
+                    <h3 class="text-2xl font-semibold mb-3">Leak-Proof &amp; Durable</h3>
+                    <p class="text-gray-700">Designed to hold your hot or cold beverages without leaks, for a perfect drinking experience.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-5xl text-accent-brown mb-4">✨</div>
+                    <h3 class="text-2xl font-semibold mb-3">Innovative Experience</h3>
+                    <p class="text-gray-700">Turn your daily ritual into an unforgettable and eco-conscious moment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-secondary-beige">
+        <div class="container mx-auto px-4 text-center max-w-3xl">
+            <h2 class="text-4xl font-bold mb-8 text-primary-green">Our Story &amp; Mission</h2>
+            <p class="text-lg leading-relaxed mb-6 text-gray-800">
+                At EcoSip, we believe that enjoying your favorite hot or cold beverage shouldn't come at the cost of our planet. Founded with a passion for sustainability and innovation, we set out to create a truly revolutionary product: edible cups.
+            </p>
+            <p class="text-lg leading-relaxed text-gray-800">
+                Our mission is simple: to provide a delicious, convenient, and environmentally friendly alternative to traditional single-use cups. We're committed to reducing waste, inspiring conscious consumption, and making every sip a step towards a greener future. Join us in making a difference, one edible cup at a time!
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-light-gray">
+        <div class="container mx-auto px-4 max-w-xl">
+            <h2 class="text-4xl font-bold text-center mb-8 text-primary-green">Get in Touch</h2>
+            <form class="bg-white p-8 rounded-lg shadow-md">
+                <div class="mb-6">
+                    <label for="name" class="block text-gray-700 text-sm font-bold mb-2">Name</label>
+                    <input type="text" id="name" name="name" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-primary-green" placeholder="Your Name">
+                </div>
+                <div class="mb-6">
+                    <label for="email" class="block text-gray-700 text-sm font-bold mb-2">Email</label>
+                    <input type="email" id="email" name="email" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-primary-green" placeholder="your@example.com">
+                </div>
+                <div class="mb-6">
+                    <label for="message" class="block text-gray-700 text-sm font-bold mb-2">Message</label>
+                    <textarea id="message" name="message" rows="6" class="shadow appearance-none border rounded w-full py-3 px-4 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-primary-green" placeholder="How can we help you?"></textarea>
+                </div>
+                <div class="flex items-center justify-center">
+                    <button type="submit" class="bg-primary-green hover:bg-emerald-700 text-white font-bold py-3 px-8 rounded-full focus:outline-none focus:shadow-outline transition duration-300 transform hover:scale-105">Send Message</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-text py-8 text-white text-center">
+        <div class="container mx-auto px-4">
+            <p class="mb-4">&copy; 2023 EcoSip. All rights reserved. Made with love for the planet.</p>
+            <div class="flex justify-center space-x-6">
+                <a href="#" class="text-white hover:text-primary-green transition duration-300">
+                    FB
+                </a>
+                <a href="#" class="text-white hover:text-primary-green transition duration-300">
+                    TW
+                </a>
+                <a href="#" class="text-white hover:text-primary-green transition duration-300">
+                    IG
+                </a>
+            </div>
+            <div class="mt-4 text-sm">
+                <a href="#hero" class="text-white hover:text-primary-green px-2">Home</a> |
+                <a href="#features" class="text-white hover:text-primary-green px-2">Features</a> |
+                <a href="#about" class="text-white hover:text-primary-green px-2">About</a> |
+                <a href="#contact" class="text-white hover:text-primary-green px-2">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Toggle Script -->
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
